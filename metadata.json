@@ -1,0 +1,6 @@
+{
+  "name": "Hook Me Up Homey",
+  "description": "Offline-first US resource finder for food, shelter, trans/LGBTQ+ support, peer Homeys, community meetups, and 24/7 lifelines.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
